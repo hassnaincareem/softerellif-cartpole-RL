@@ -3,7 +3,7 @@
 ## 1. Install
 
 ```bash
-cd /Users/romaisakarimsoomro/Desktop/sproj
+cd softerellif-cartpole-RL
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
